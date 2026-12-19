@@ -1,0 +1,245 @@
+{
+  "site": {
+    "name": "north",
+    "suffix": ".studio",
+    "copyright": "© 2026 North Studio",
+    "eyebrow": "Creative space / Welcome",
+    "badge": "Designed your way"
+  },
+  "customisation": {
+    "enabled": true
+  },
+  "design": {
+    "theme": "Violet",
+    "accent": "#6758e8",
+    "accent2": "#38bdf8",
+    "background": "#f4f6fa",
+    "surface": "#ffffff",
+    "textColor": "#172033",
+    "mutedColor": "#64748b",
+    "layout": "side",
+    "style": "soft",
+    "density": "normal",
+    "align": "left",
+    "font": "system",
+    "motion": "on",
+    "radius": 18,
+    "scale": 100,
+    "columns": 3,
+    "ratio": "4/3"
+  },
+  "socials": {
+    "heading": "Follow us",
+    "links": [
+      {
+        "platform": "Facebook",
+        "url": "https://www.facebook.com/"
+      },
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/"
+      },
+      {
+        "platform": "X (Twitter)",
+        "url": "https://x.com/"
+      },
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/"
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "platform": "Pinterest",
+        "url": "https://www.pinterest.com/"
+      },
+      {
+        "platform": "Threads",
+        "url": "https://www.threads.net/"
+      },
+      {
+        "platform": "Bluesky",
+        "url": "https://bsky.app/"
+      },
+      {
+        "platform": "WhatsApp",
+        "url": "https://wa.me/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "home",
+      "order": 0,
+      "type": "home",
+      "label": "Home",
+      "enabled": true,
+      "content": {
+        "eyebrow": "Welcome to our space!!!",
+        "title": "Page Title",
+        "description": "A clean, modern place for ideas, schedules and images. Make it yours with the appearance editor.",
+        "button": "Explore images →",
+        "heroSymbol": "✳",
+        "sectionTitle": "Explore our space",
+        "cards": [
+          {
+            "symbol": "◈",
+            "title": "Our work",
+            "description": "Browse our curated image gallery.",
+            "target": "images"
+          },
+          {
+            "symbol": "◷",
+            "title": "Timetable",
+            "description": "See what's coming up during the week.",
+            "target": "timetable"
+          },
+          {
+            "symbol": "✉",
+            "title": "Get in touch",
+            "description": "Find our contact details and say hello.",
+            "target": "contact"
+          }
+        ],
+        "latestNewsTitle": "Latest news",
+        "latestNewsPage": "news"
+      }
+    },
+    {
+      "id": "timetable",
+      "order": 2,
+      "type": "information",
+      "label": "Timetable",
+      "enabled": true,
+      "content": {
+        "eyebrow": "Plan your week",
+        "title": "Timetable.",
+        "description": "Our weekly activities and sessions.",
+        "sections": [
+          {
+            "type": "timetable",
+            "columns": [
+              "Day",
+              "Time",
+              "Activity"
+            ],
+            "entries": [
+              {
+                "day": "Monday",
+                "time": "09:00 – 11:00",
+                "activity": "Creative workshop"
+              },
+              {
+                "day": "Wednesday",
+                "time": "13:00 – 15:00",
+                "activity": "Open studio"
+              },
+              {
+                "day": "Friday",
+                "time": "10:00 – 12:00",
+                "activity": "Community session"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact",
+      "order": 1,
+      "type": "information",
+      "label": "Contact",
+      "enabled": true,
+      "content": {
+        "eyebrow": "Stay connected",
+        "title": "Contact.",
+        "description": "Have a question or want to arrange a visit?",
+        "sections": [
+          {
+            "type": "contact",
+            "heading": "Say hello",
+            "email": "hello@example.com",
+            "phone": "+61 2 1234 5678",
+            "address": "Sydney, NSW, Australia"
+          },
+          {
+            "type": "text",
+            "heading": "Visit us",
+            "paragraphs": [
+              "Get in touch to arrange a visit."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "images",
+      "order": 4,
+      "type": "images",
+      "label": "Images",
+      "enabled": true,
+      "content": {
+        "eyebrow": "Our collection",
+        "title": "Images & inspiration.",
+        "description": "A selection of images and projects.",
+        "items": [
+          {
+            "location": "images/studio.jpg",
+            "name": "Our Studio",
+            "description": "A look inside our creative space."
+          },
+          {
+            "location": "images/workshop.jpg",
+            "name": "Workshop",
+            "description": "Highlights from a recent workshop."
+          },
+          {
+            "location": "images/community.jpg",
+            "name": "Community",
+            "description": "Bringing people and ideas together."
+          }
+        ]
+      }
+    },
+    {
+      "id": "news",
+      "order": 3,
+      "type": "news",
+      "label": "News",
+      "enabled": true,
+      "content": {
+        "eyebrow": "News & updates",
+        "title": "Latest news.",
+        "description": "Updates from our studio and community.",
+        "articles": [
+          {
+            "number": 8,
+            "title": "New creative sessions",
+            "date": "2026-12-18",
+            "heading": "Upcoming workshops",
+            "paragraphs": [
+              "We are pleased to share our next series of creative sessions. Everyone is welcome to participate.",
+              "See the timetable for upcoming dates and activities."
+            ]
+          },
+          {
+            "number": 9,
+            "title": "Community update",
+            "date": "2026-12-10",
+            "heading": "A busy month at the studio",
+            "paragraphs": [
+              "Thank you to everyone who joined our recent activities.",
+              "We look forward to sharing more updates soon."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
