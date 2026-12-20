@@ -10,13 +10,13 @@
     "enabled": false
   },
   "design": {
-    "theme": "Violet",
-    "accent": "#6758e8",
-    "accent2": "#38bdf8",
-    "background": "#f4f6fa",
+    "theme": "Coral",
+    "accent": "#ef4444",
+    "accent2": "#fb923c",
+    "background": "#fff5f2",
     "surface": "#ffffff",
-    "textColor": "#172033",
-    "mutedColor": "#64748b",
+    "textColor": "#49231e",
+    "mutedColor": "#926d65",
     "layout": "side",
     "style": "soft",
     "density": "normal",
@@ -81,7 +81,7 @@
       "label": "Home",
       "enabled": true,
       "content": {
-        "eyebrow": "Welcome to our space",
+        "eyebrow": "Welcome",
         "title": "Make room for something great.",
         "description": "A clean, modern place for ideas, schedules and images. Make it yours with the appearance editor.",
         "button": "Explore images →",
@@ -105,6 +105,12 @@
             "title": "Get in touch",
             "description": "Find our contact details and say hello.",
             "target": "contact"
+          },
+          {
+            "symbol": "◈",
+            "title": "Test Page Card",
+            "description": "go to the test page",
+            "target": "TestPage"
           }
         ],
         "latestNewsTitle": "Latest news",
@@ -236,6 +242,27 @@
             "paragraphs": [
               "Thank you to everyone who joined our recent activities.",
               "We look forward to sharing more updates soon."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "TestPage",
+      "order": 5,
+      "type": "information",
+      "label": "Test Page",
+      "enabled": true,
+      "content": {
+        "eyebrow": "Test Heading small",
+        "title": "Test Page Title",
+        "description": "Description goes here",
+        "sections": [
+          {
+            "type": "text",
+            "heading": "New section",
+            "paragraphs": [
+              ""
             ]
           }
         ]
