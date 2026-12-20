@@ -7,7 +7,7 @@
     "badge": "Designed your way"
   },
   "customisation": {
-    "enabled": true
+    "enabled": false
   },
   "design": {
     "theme": "Violet",
@@ -81,8 +81,8 @@
       "label": "Home",
       "enabled": true,
       "content": {
-        "eyebrow": "Welcome to our space!!!",
-        "title": "Page Title",
+        "eyebrow": "Welcome to our space",
+        "title": "Make room for something great.",
         "description": "A clean, modern place for ideas, schedules and images. Make it yours with the appearance editor.",
         "button": "Explore images →",
         "heroSymbol": "✳",
@@ -113,7 +113,7 @@
     },
     {
       "id": "timetable",
-      "order": 2,
+      "order": 1,
       "type": "information",
       "label": "Timetable",
       "enabled": true,
@@ -152,7 +152,7 @@
     },
     {
       "id": "contact",
-      "order": 1,
+      "order": 2,
       "type": "information",
       "label": "Contact",
       "enabled": true,
@@ -180,7 +180,7 @@
     },
     {
       "id": "images",
-      "order": 4,
+      "order": 3,
       "type": "images",
       "label": "Images",
       "enabled": true,
@@ -209,7 +209,7 @@
     },
     {
       "id": "news",
-      "order": 3,
+      "order": 4,
       "type": "news",
       "label": "News",
       "enabled": true,
@@ -219,7 +219,7 @@
         "description": "Updates from our studio and community.",
         "articles": [
           {
-            "number": 8,
+            "number": 10,
             "title": "New creative sessions",
             "date": "2026-12-18",
             "heading": "Upcoming workshops",
